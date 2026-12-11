@@ -1,8 +1,10 @@
-Know1 | Task 12 | CS 305 / CIT 332
+# Know1 | Task 12 | CS 305 / CIT 332
+---
 Name: Ganesh Paudel
-Student ID: 903058831
+---
 
-LOCAL SETUP
+## LOCAL SETUP
+---
 1. Install XAMPP with PHP 8 and MySQLi. Start Apache and MySQL.
 2. Place the project in C:\xampp\htdocs\login_project so login.php is directly
    inside that folder. On Linux use /opt/lampp/htdocs/login_project.
@@ -13,19 +15,22 @@ LOCAL SETUP
    student row has a 60-character bcrypt hash.
 5. Open http://localhost/login_project/ in a browser.
 
-LOCAL DEMO Credentials:
+## LOCAL DEMO Credentials:
+---
 Username: admin
 Password: admin123
 
 
-Optional extra account
+## Optional extra account
+---
 From the project folder in Windows Command Prompt run
 C:\xampp\php\php.exe database\create_user.php
 Use a new username. This utility calls password_hash() and inserts the
 result with a prepared statement. The SQL import already supplies student.
 
 
-Reflection (draft to personalize)
+## Reflection
+---
 I learned how a PHP session carries a verified username across requests.
 The part I found most challenging was protecting the dashboard when someone
 opens its URL directly. Checking the session before sending HTML lets PHP
