@@ -6,14 +6,14 @@ Name: Ganesh Paudel
 ## LOCAL SETUP
 ---
 1. Install XAMPP with PHP 8 and MySQLi. Start Apache and MySQL.
-2. Place the project in C:\xampp\htdocs\login_project so login.php is directly
-   inside that folder. On Linux use /opt/lampp/htdocs/login_project.
+2. Place the project in C:\xampp\htdocs\Y_Login so login.php is directly
+   inside that folder. On Linux use /opt/lampp/htdocs/Y_Login.
 3. Visit http://localhost/phpmyadmin/ and select Import at the server level.
    Choose database/setup.sql and click Go. It creates user_auth, users and the
    demo account. Repeating the import preserves existing accounts and passwords.
 4. Optionally import database/verify.sql to inspect the schema and confirm the
    student row has a 60-character bcrypt hash.
-5. Open http://localhost/login_project/ in a browser.
+5. Open http://localhost/Y_Login/ in a browser.
 
 ## LOCAL DEMO Credentials:
 ---
